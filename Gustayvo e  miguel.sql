@@ -1,5 +1,5 @@
-Create database msc;
-use msc;
+Create database mscs;
+use mscs;
  
 CREATE TABLE TB_BANDAS_E_CANTORES(
 id_bc int primary key auto_increment,
